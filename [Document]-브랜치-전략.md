@@ -1,42 +1,49 @@
-# 커밋 기준
+# 브랜치 전략 설명
 
-1Action, 1Commit을 원칙으로 합니다.
-ex)readme파일 생성, 단순구조의 <정수> 자료구조 컨텐츠 추가
+![브랜치전략(1)](https://user-images.githubusercontent.com/93778192/185773252-f010d735-3428-4c8c-8642-27edc385ba58.png)
 
-1Action의 기준은 엄격하지 않으며 
-지나치게 작은 단위 (문서 n줄 수정), 지나치게 큰 단위(하나의 구조 추가), 하나의 단위가 아닌 것(선형 구조의 배열, 연결리스트 추가)이라면 관계 없습니다.
+GIT FLOW 전략을 간소화하여 사용함.
+배포용 프로그램의 손상을 방지하기 위해 Master branch의 하위에 별도의 Develope branch를 두는 GIT FLOW 전략을 채택함.
+Master branch를 하나 생성한 다음, Master Branch에서 Develope branch로 뻗어나오게 됨.
+Develope branch에서는 각 팀원들의 개발 branch를 생성함으로써 3개의 세부 branch를 생성함.
+팀원 별 세부 branch에서 개발된 코드들은 Develope branch에서 병합하고, 이 코드를 Master branch로 병합함으로써 배포함.
 
-★develop나 master 브랜치에는 직접 커밋하지 않고 머지만 진행합니다.
+# 브랜치 구조
 
-# 커밋 메세지 작성 가이드
+## **1. Master Branch**
 
-- 0.원활한 의사소통을 위해 타입을 제외한 메세지는 한글로 작성합니다. (학습단계이므로 외국인과의 협업 가능성은 배제하였습니다.)
-- 1.제목은 50자 이내로
-- 2.제목 첫글자를 대문자로
-- 3.제목 끝에 . 금지
-- 4.제목은 "타입 : 메세지" 의 형식으로 작성 할 것
-- 5.본문은 어떻게보다 무엇을, 왜에 맞춰 작성 할 것
-- *★6.이슈와 관련 있는 커밋의 경우 Github - 제목(이나 본문)에 이슈 번호 붙일 것*
+**Release(배포)출시 할 수 있는 브랜치**
 
-Merge pull request #123 from someuser/somebranch
-Github은 이와 같이 커밋 메시지에 #번호로 된 부분을 해당 Github 저장소의 이슈 번호로 인식하고, 클릭할 수 있는 링크로 바꿔줍니다. 이것을 이용하면 Github의 이슈와 개발 내역 관리 기능을 활용할 수 있게 됩니다. #번호는 커밋 메시지 어디에 있어도 잘 인식되기 때문에 제목과 본문 중 어느 곳에 넣어도 상관 없지만, 제목을 다음과 같이 적절히 포매팅 하는 것을 제안해 드립니다.
+최종 배포(Release) 이력을 관리하기 위한 최상위 브랜치입니다.**배포 가능한 상태**만을 관리합니다.
 
-{키워드} #번호 - 내용
+## **2. Develop Branch**
 
----
+**다음 출시 버전을 개발하는 브랜치**
 
-# 커밋  타입
-- Feat : 새로운 기능 추가
-- Fix : 버그 수정
-- Design : 사용자 UI 디자인 변경
-- Refactor : 코드 리팩토링
-- Comment : 필요한 주석 추가 및 변경
-- Docs : 문서 수정
-- Rename : 파일 혹은 폴더명 수정 또는 이동
-- Remove : 파일 삭제
+Master에서 분기되어 기능 개발을 위한 브랜치들을 병합하기 위해 사용 합니다.이 브랜치를 기반으로 개발을 진행. 즉, 모든 기능이 추가되고 버그가 수정되어 배포 가능한 안정적인 상태라면 develop 브랜치를 ‘master’ 브랜치에 병합(**merge**)합니다.
 
+## **3. Feature branch**
+
+**기능을 개발하는 브랜치 (Local)**
+
+feature 브랜치는 새로운 기능 개발 및 버그 수정이 필요할 때마다 ‘develop’ 브랜치로부터 분기합니다. feature 브랜치에서의 작업은 기본적으로 공유할 필요가 없기 때문에, 주로 ***자신의 로컬 저장소에서 관리합니다.***
+
+
+# 분기 기준
+![데이터구조도](https://user-images.githubusercontent.com/93778192/185774355-aa1d0bc1-7712-4d84-a7e2-0858faf92221.png)
+
+master에서 develop브랜치로 분기후 프로젝트의 진행 구조(단순, 선형, 비선형)기준으로 팀원 각각은 feat브랜치로 분기합니다. 각자의 기능이 구현되면 PR을 통해 merge합니다. 제품에 이상이 없으면 master 브랜치에 배포합니다.
+
+
+# **네이밍 규칙**
+
+- **master** (Main Branch)
+- **develop** (Main Branch)
+- **feat**/<Issue_number>/<Feature_name>
+
+**ex)feat/<#9>/정수,실수 개발**
+
+**#9내용 - 단순구조에 해당 하는 자료구조 구성**
 
 ## 참고 자료
-- https://udacity.github.io/git-styleguide/
-- https://afsdzvcx123.tistory.com/entry/Git-4%EC%9E%A5-%EC%BB%A4%EB%B0%8B
-- https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/
+https://gmlwjd9405.github.io/2018/05/11/types-of-git-branch.html
