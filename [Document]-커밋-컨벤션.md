@@ -10,13 +10,13 @@ ex)readme파일 생성, 단순구조의 <정수> 자료구조 컨텐츠 추가
 
 # 커밋 메세지 작성 가이드
 
-0.원활한 의사소통을 위해 타입을 제외한 메세지는 한글로 작성합니다. (학습단계이므로 외국인과의 협업 가능성은 배제하였습니다.)
-1.제목은 50자 이내로
-2.제목 첫글자를 대문자로
-3.제목 끝에 . 금지
-4.제목은 "타입 : 메세지" 의 형식으로 작성 할 것
-5.본문은 어떻게보다 무엇을, 왜에 맞춰 작성 할 것
-*★6.이슈와 관련 있는 커밋의 경우 Github - 제목(이나 본문)에 이슈 번호 붙일 것*
+- 0.원활한 의사소통을 위해 타입을 제외한 메세지는 한글로 작성합니다. (학습단계이므로 외국인과의 협업 가능성은 배제하였습니다.)
+- 1.제목은 50자 이내로
+- 2.제목 첫글자를 대문자로
+- 3.제목 끝에 . 금지
+- 4.제목은 "타입 : 메세지" 의 형식으로 작성 할 것
+- 5.본문은 어떻게보다 무엇을, 왜에 맞춰 작성 할 것
+- *★6.이슈와 관련 있는 커밋의 경우 Github - 제목(이나 본문)에 이슈 번호 붙일 것*
 
 Merge pull request #123 from someuser/somebranch
 Github은 이와 같이 커밋 메시지에 #번호로 된 부분을 해당 Github 저장소의 이슈 번호로 인식하고, 클릭할 수 있는 링크로 바꿔줍니다. 이것을 이용하면 Github의 이슈와 개발 내역 관리 기능을 활용할 수 있게 됩니다. #번호는 커밋 메시지 어디에 있어도 잘 인식되기 때문에 제목과 본문 중 어느 곳에 넣어도 상관 없지만, 제목을 다음과 같이 적절히 포매팅 하는 것을 제안해 드립니다.
@@ -26,18 +26,17 @@ Github은 이와 같이 커밋 메시지에 #번호로 된 부분을 해당 Gith
 ---
 
 # 커밋  타입
-
-Feat : 새로운 기능 추가
-Fix : 버그 수정
-Design : 사용자 UI 디자인 변경
-Refactor : 코드 리팩토링
-Comment : 필요한 주석 추가 및 변경
-Docs : 문서 수정
-Rename : 파일 혹은 폴더명 수정 또는 이동
-Remove : 파일 삭제
+- Feat : 새로운 기능 추가
+- Fix : 버그 수정
+- Design : 사용자 UI 디자인 변경
+- Refactor : 코드 리팩토링
+- Comment : 필요한 주석 추가 및 변경
+- Docs : 문서 수정
+- Rename : 파일 혹은 폴더명 수정 또는 이동
+- Remove : 파일 삭제
 
 
 ## 참고 자료
-https://udacity.github.io/git-styleguide/
-https://afsdzvcx123.tistory.com/entry/Git-4%EC%9E%A5-%EC%BB%A4%EB%B0%8B
-https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/
+- https://udacity.github.io/git-styleguide/
+- https://afsdzvcx123.tistory.com/entry/Git-4%EC%9E%A5-%EC%BB%A4%EB%B0%8B
+- https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/
