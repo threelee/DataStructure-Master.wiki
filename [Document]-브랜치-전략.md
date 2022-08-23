@@ -2,11 +2,10 @@
 
 ![브랜치전략(1)](https://user-images.githubusercontent.com/93778192/185773252-f010d735-3428-4c8c-8642-27edc385ba58.png)
 
-GIT FLOW 전략을 간소화하여 사용함.
-배포용 프로그램의 손상을 방지하기 위해 Master branch의 하위에 별도의 Develope branch를 두는 GIT FLOW 전략을 채택함.
-Master branch를 하나 생성한 다음, Master Branch에서 Develope branch로 뻗어나오게 됨.
-Develope branch에서는 각 팀원들의 개발 branch를 생성함으로써 3개의 세부 branch를 생성함.
-팀원 별 세부 branch에서 개발된 코드들은 Develope branch에서 병합하고, 이 코드를 Master branch로 병합함으로써 배포함.
+GIT FLOW 전략을 간소화하였습니다.
+배포용 프로그램의 손상을 방지하기 위해 Master branch의 하위에 별도의 Develope branch를 두는 GIT FLOW 전략을 채택하였습니다.
+Develope branch에서 각 팀원들은 Feat branch로 분기합니다.
+개발된 코드들은 우선 Develope branch에 병합하고, 배포가 가능하다고 판단 되었을 때 Master branch로 병합니다.
 
 # 브랜치 구조
 
