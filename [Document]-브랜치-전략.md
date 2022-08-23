@@ -5,7 +5,7 @@
 GIT FLOW 전략을 간소화하였습니다.
 배포용 프로그램의 손상을 방지하기 위해 Master branch의 하위에 별도의 Develope branch를 두는 GIT FLOW 전략을 채택하였습니다.
 Develope branch에서 각 팀원들은 Feat branch로 분기합니다.
-개발된 완료된 각 브랜치는 우선 Develope branch에 병합하고, 배포가 가능하다고 판단 되었을 때 Master branch로 병합니다.
+개발이 완료된 각 브랜치는 우선 Develope branch에 병합하고, 배포가 가능하다고 판단 되었을 때 Master branch로 병합니다.
 
 # 브랜치 구조
 
